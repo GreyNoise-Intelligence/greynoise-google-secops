@@ -6,7 +6,7 @@ This directory contains the Google SecOps SIEM components for the GreyNoise Inte
 
 Before using these components, ensure GreyNoise data is being ingested into Google SecOps SIEM.
 
-> 📥 **Ingestion Script**: Visit the [Chronicle Ingestion Scripts Repository](https://github.com/chronicle/ingestion-scripts/greynoise).
+> 📥 **Ingestion Script**: Visit the [Chronicle Ingestion Scripts Repository](https://github.com/chronicle/ingestion-scripts/tree/main/greynoise_intelligence).
 
 ## Components
 

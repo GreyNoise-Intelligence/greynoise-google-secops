@@ -6,7 +6,7 @@ Welcome! Here you can find guidance on the best way to contribute to this repo.
 Bugs Reports / Feature Requests
 ---------------------------------
 
-We are happy to receive feature request or bug reports on the GitHub [issue tracker].
+We are happy to receive feature requests or bug reports on the GitHub [issue tracker].
 
 A bug report is most useful if it gives detailed, *reproducible* instructions. Additionally, it should include:
 
@@ -26,9 +26,9 @@ We appreciate PRs but encourage you to follow these guidelines for the reviewer:
 
 * Provide context to the reviewer in the "Description" of the PR.
 * Add/update tests for the code modified.
-* PRs should be kept small and cohesive. If you're making bigger change, consider chunking up the PR into small pieces.
+* PRs should be kept small and cohesive. If you're making a bigger change, consider chunking up the PR into small pieces.
 
-Github actions are use to run tests on the latest ubuntu:20.04 image.
+Github actions are used to run tests on the latest ubuntu:20.04 image.
 
 Commits
 -------
